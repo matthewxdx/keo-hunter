@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+report.md
+report.json
+dist/
+*.egg-info/
