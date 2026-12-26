@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keohunter"
+version = "0.1.0"
+description = "Find legitimate contests, giveaways, credits and gigs eligible from Vietnam, powered by Exa search"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Luu Quang Hai" }]
+keywords = ["exa", "search", "hackathon", "giveaway", "freelance", "vietnam"]
+
+[project.scripts]
+keohunter = "keohunter:main"
+
+[tool.setuptools]
+py-modules = ["keohunter"]
